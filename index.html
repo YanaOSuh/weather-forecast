@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather forecast</title>
+    <link rel="icon" href="https://cdn.glitch.global/abcc2f6e-4789-4e32-9fdb-bac1f679037d/sunnyIcon.png?v=1689781977397">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    
+    <div id="container">
+        <div id="headerText">
+            <h1>Check the weather in</h1>
+        </div>
+        <div id="header">
+            <input type="text" spellcheck="false" id="input" placeholder="Please enter city...">
+        </div>
+        <div id="whenWhere">
+            <p id="city"></p>
+            <p id="date"></p>
+        </div>
+        <div id="now">
+            <p id="temperature"></p>
+            <p id="feelsLike"></p>
+            <p id="conditions"></p>
+            <p id="variation"></p>
+            <p id="humidity"></p>
+        </div>
+        <div class="link">
+            <a class="myInfo" href="https://yanaos-portfolio.netlify.app/" target="_blank">Developed by YanaOS</a>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

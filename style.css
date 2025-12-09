@@ -1,0 +1,119 @@
+body {
+    background-image: url(https://cdn.glitch.global/abcc2f6e-4789-4e32-9fdb-bac1f679037d/sunrise.jpg?v=1689785189696);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 20%;
+    margin: 0;
+}
+#container {
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(233, 200, 200, 0.3), rgba(0, 0, 0, 0.3));
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    position: relative;
+}
+#headerText, #header {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+h1 {
+    text-align: center;
+    color: rgba(255, 246, 229, 0.892);
+    font-size: 45px;
+    text-shadow: 5px 5px 4px #2b2926;
+    font-family: 'Merriweather', serif;
+}
+#input {
+    padding: 15px;
+    /* background-color:rgba(142, 127, 161, 0.3) ; */
+    /* background-color:rgba(245, 212, 205, 0.3); */
+    background-color: rgba(119, 133, 137, 0.4);
+    border-radius: 20px;
+    border: 3px solid #fdb88f;
+    font-size: 20px;
+}
+#input:focus {
+    background-color: rgba(245, 212, 205, 0.4);;
+    transition: 2s;
+}
+#whenWhere {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    display: none;
+}
+#city {
+    font-size: 45px;
+    color: aliceblue;
+    text-shadow: 5px 5px 10px black;
+    text-align: center;
+    font-family: 'Merriweather', serif;
+}
+#date {
+    font-size: 24px;
+    color: aliceblue;
+    text-shadow: 5px 5px 10px black;
+    font-family: 'Merriweather', serif;
+}
+#now {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    display: none;
+} 
+#temperature {
+    font-size: 110px;
+    font-weight: bold;
+    color: aliceblue;
+    text-shadow: 5px 5px 4px black;
+    margin: 0;
+    font-family: 'Merriweather', serif;
+}
+#feelsLike {
+    font-size: 30px;
+    color: aliceblue;
+    font-weight: bold;
+    font-family: 'Merriweather', serif;
+}
+#conditions {
+    font-size: 32px;
+    color: aliceblue;
+    font-weight: bold;
+    font-style: italic;
+    text-shadow: 5px 5px 10px black;
+    font-family: 'Merriweather', serif;
+}
+#variation {
+    font-size: 26px;
+    color: aliceblue;
+    font-weight: bold;
+    font-family: 'Merriweather', serif;
+}
+#humidity {
+    font-size: 26px;
+    color: aliceblue;
+    font-style: italic;
+    font-family: 'Merriweather', serif;
+}
+.link {
+  position: absolute;
+  bottom: 5%;
+  right: 5%;
+}    
+.myInfo {
+  font-family: 'Merriweather', serif;
+  font-size: 12px;
+  color: #c29f89;
+  text-decoration: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+@media all and (max-width:500px) {
+    h1 {
+        font-size: 30px;
+    }
+}
